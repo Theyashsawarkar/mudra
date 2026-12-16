@@ -9,3 +9,23 @@ logo = "assets/logo.svg"
 shloka = "यतो हस्तस्ततो दृष्टिर्यतो दृष्टिस्ततो मनः ।\nयतो मनस्ततो भावो यतो भावस्ततो रसः ॥"
 shloka_meaning = "Where the hand goes the eyes follow; where the eyes go, the mind; where the mind goes, feeling; and where feeling goes, delight."
 shloka_source = "Abhinaya Darpaṇa, c. v. 37"
+
+# the home page (scripts/build-site.py): the pitch and three ideas
+lead = "Find any key by what it does."
+more = "mudra searches every keybinding on the desktop (sway, tmux, kitty, Zed and the tools' own) by what it does, shows the real key caps, and runs the one you pick."
+still = "assets/tour/still.webp"   # the panel alone, on M82 (until its tour is made)
+
+[[ideas]]
+title = "Search by what it does"
+text = "Type \"kill window\" and find the key, whichever app it's in."
+icon = "keys"
+
+[[ideas]]
+title = "Each app a colour"
+text = "Every app is a coloured chip, and clashes stand out."
+icon = "look"
+
+[[ideas]]
+title = "Enter runs it"
+text = "Found it? Enter does it."
+icon = "bolt"
