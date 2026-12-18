@@ -29,3 +29,38 @@ icon = "look"
 title = "Enter runs it"
 text = "Found it? Enter does it."
 icon = "bolt"
+
+# the tour on the home page (made by ~/dotfiles/tour: make.sh mudra /home/yash/.cache/vayu-tours/wt-pub/mudra); times in seconds
+[tour]
+len = 35
+label = "A 35 second tour of mudra: search by what it does, real key caps, every app, its own tab, every space key, at once"
+
+[[tour.chapters]]
+t = 0
+name = "mudra"
+keys = []
+
+[[tour.chapters]]
+t = 6.0
+name = "Search by what it does"
+keys = ["Super", "Shift", "/"]
+
+[[tour.chapters]]
+t = 12.6
+name = "Real key caps"
+keys = ["j", "k"]
+
+[[tour.chapters]]
+t = 15.4
+name = "Every app, its own tab"
+keys = ["Tab"]
+
+[[tour.chapters]]
+t = 21.0
+name = "Every Space key, at once"
+keys = ["Space", "f", "l"]
+
+[[tour.chapters]]
+t = 30.4
+name = "Install"
+keys = []
