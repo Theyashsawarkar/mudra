@@ -1,0 +1,33 @@
+{
+"assets/tour/poster.webp@d74ba91027": {
+"w": 1920,
+"h": 1080,
+"avif": [
+"assets/sized/assets-tour-poster-d74ba91027-400.avif 400w",
+"assets/sized/assets-tour-poster-d74ba91027-600.avif 600w",
+"assets/sized/assets-tour-poster-d74ba91027-900.avif 900w",
+"assets/sized/assets-tour-poster-d74ba91027-1600.avif 1600w",
+"assets/sized/assets-tour-poster-d74ba91027-1920.avif 1920w"
+],
+"webp": [
+"assets/sized/assets-tour-poster-d74ba91027-400.webp 400w",
+"assets/sized/assets-tour-poster-d74ba91027-600.webp 600w",
+"assets/sized/assets-tour-poster-d74ba91027-900.webp 900w",
+"assets/sized/assets-tour-poster-d74ba91027-1600.webp 1600w",
+"assets/sized/assets-tour-poster-d74ba91027-1920.webp 1920w"
+],
+"files": [
+"assets/sized/assets-tour-poster-d74ba91027-400.avif",
+"assets/sized/assets-tour-poster-d74ba91027-400.webp",
+"assets/sized/assets-tour-poster-d74ba91027-600.avif",
+"assets/sized/assets-tour-poster-d74ba91027-600.webp",
+"assets/sized/assets-tour-poster-d74ba91027-900.avif",
+"assets/sized/assets-tour-poster-d74ba91027-900.webp",
+"assets/sized/assets-tour-poster-d74ba91027-1600.avif",
+"assets/sized/assets-tour-poster-d74ba91027-1600.webp",
+"assets/sized/assets-tour-poster-d74ba91027-1920.avif",
+"assets/sized/assets-tour-poster-d74ba91027-1920.webp"
+],
+"lq": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQBACdASoYAA4APt1cpkyopSOiMAgBEBuJZQAAW+kj0uVrc/4r9zwMAAD+8XTEGdYVa98MujG74Ql9SrOF0EuNjnEytwsBevFHIEyB6ST+6aemZClCQYAA"
+}
+}
